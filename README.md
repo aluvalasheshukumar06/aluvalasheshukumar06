@@ -56,20 +56,24 @@ I specialize in bridging the gap between robust backend development and cutting-
 
 ## 💼 Experience
 
-### Agentic AI Developer Intern
+### Doctor's Mobile App
 
-**Seventh Horse Agri-Tech Limited (MATIC)**
+**Staminal Technologies**
 
 #### Key Contributions
 
-* Developed and deployed AI-powered workflow automation systems.
-* Integrated Google Gemini API with business workflows.
-* Built Telegram Bot automation solutions.
-* Designed intelligent task management systems with duplicate task detection.
-* Created NLP-based document extraction and processing workflows.
-* Automated daily, weekly, and monthly reporting systems using AI-generated summaries.
-* Implemented scalable automation architectures with robust error handling and scheduling mechanisms.
-* Improved operational efficiency by reducing manual effort through automation.
+* Designed and developed patient appointment scheduling and management features.
+* Implemented secure doctor–patient communication through chat and video consultation.
+* Integrated electronic medical records (EMR) for easy access to patient history.
+* Developed prescription management and digital prescription generation functionality.
+* Added medication reminders and follow-up notification systems.
+* Integrated payment gateway for consultation fees and online transactions.
+* Implemented role-based authentication and data security compliant with healthcare privacy requirements.
+* Built dashboard and analytics modules for doctors to track appointments and patient interactions.
+* Optimized app performance, responsiveness, and user experience across mobile devices.
+* Collaborated with healthcare professionals to gather requirements and improve workflows.
+* Conducted testing, bug fixing, and deployment to ensure application reliability and stability.
+* Integrated third-party services such as SMS, email notifications, and telemedicine platforms.
 
 ---
 
@@ -122,7 +126,7 @@ Building AI assistants capable of interacting with business applications, websit
 
 ## 🎯 Career Objective
 
-To contribute to innovative software products and AI-driven solutions while continuously enhancing my expertise in backend engineering, automation systems, and intelligent agents.
+To begin my professional career in a reputable organization where I can apply my technical knowledge, develop my skills, and contribute effectively to achieving organizational goals while building a successful career.
 
 ---
 

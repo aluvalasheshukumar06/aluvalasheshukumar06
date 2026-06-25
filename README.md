@@ -139,7 +139,7 @@ www.linkedin.com/in/sheshu-kumar-alwala-b1a7b0418
 [aluvalasheshukumar06@gmail.com](mailto:aluvalasheshukumar06@gmail.com)
 
 🔗 Portfolio Website:
-https://ndineshreddy-portfolio.netlify.app/
+https://sheshukumar.vercel.app/
 
 📍 Location:
 Chennai, India

@@ -3,7 +3,7 @@
 ### Computer Science Engineer | Backend Developer
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Times+New+Roman&size=24&pause=1000&center=true&vCenter=true&width=700&lines=Computer+Science+Engineer;Agentic+AI+Developer;Backend+Developer;Building+Intelligent+Automation+Systems;Passionate+About+AI+and+Software+Engineering" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Times+New+Roman&size=24&pause=1000&center=true&vCenter=true&width=700&lines=Computer+Science+Engineer;Backend+Developer;Building+Intelligent+Automation+Systems;Passionate+About+AI+and+Software+Engineering" alt="Typing SVG" />
 </p>
 
 ---
